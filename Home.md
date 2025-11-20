@@ -1,5 +1,5 @@
 
-# Sistema de Gestión de Pedidos para Cafetería
+Sistema de Gestión de Pedidos para Cafetería
 
 ## Descripción del Proyecto
 
