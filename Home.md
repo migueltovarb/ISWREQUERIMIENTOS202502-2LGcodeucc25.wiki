@@ -47,4 +47,10 @@ Toda la documentación formal del sistema, incluyendo la Especificación de Requ
 
 ## Autor
 Juan Luis Jamioy Guerrero
+
 Estudiante de ingeniería de software
+
+## Información del curso
+Materia: Ingeniería de requisitos 
+
+Periodo académico: 2025-02
