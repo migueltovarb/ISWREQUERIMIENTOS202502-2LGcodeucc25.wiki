@@ -20,7 +20,8 @@ El sistema permite:
 - Generar reportes administrativos (ventas diarias, productos más vendidos, reportes por turno).
 - Exportar reportes en PDF o Excel.
 - Realizar respaldos y restauraciones de la base de datos.
-- La aplicación garantiza operación en tiempo real, trazabilidad de datos, seguridad y una mejora significativa en la experiencia del cliente y del personal de la cafetería.
+
+La aplicación garantiza operación en tiempo real, trazabilidad de datos, seguridad y una mejora significativa en la experiencia del cliente y del personal de la cafetería.
 
 ## Objetivo General
 
