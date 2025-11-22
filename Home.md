@@ -44,3 +44,7 @@ Digitalizar y optimizar el proceso de pedidos, facturación e inventario en una 
 ## Documentación del Proyecto (SRS)
 
 Toda la documentación formal del sistema, incluyendo la Especificación de Requisitos de Software (SRS), diagramas UML (clases, contexto), historias de usuario, mockups y trazabilidad, se encuentra disponible en las secciones laterales de esta wiki.
+
+## Autor
+Juan Luis Jamioy Guerrero
+Estudiante de ingeniería de software
